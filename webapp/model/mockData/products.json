@@ -1,0 +1,94 @@
+{
+  "products": [
+    {
+      "productId": "PROD-20001",
+      "name": "Laptop",
+      "description": "High-performance laptop with 16GB RAM and 512GB SSD.",
+      "category": "Electronics",
+      "price": 1299.99,
+      "inventoryStatus": "In Stock",
+      "imageURL": "https://via.placeholder.com/150"
+    },
+    {
+      "productId": "PROD-20002",
+      "name": "Smartphone",
+      "description": "Latest smartphone with advanced camera and fast processor.",
+      "category": "Electronics",
+      "price": 999.99,
+      "inventoryStatus": "Out of Stock",
+      "imageURL": "https://via.placeholder.com/150"
+    },
+    {
+      "productId": "PROD-20003",
+      "name": "Office Chair",
+      "description": "Ergonomic office chair for comfortable working.",
+      "category": "Furniture",
+      "price": 249.99,
+      "inventoryStatus": "In Stock",
+      "imageURL": "https://via.placeholder.com/150"
+    },
+    {
+      "productId": "PROD-20004",
+      "name": "Coffee Maker",
+      "description": "Automatic coffee maker for brewing fresh coffee.",
+      "category": "Appliances",
+      "price": 79.99,
+      "inventoryStatus": "In Stock",
+      "imageURL": "https://via.placeholder.com/150"
+    },
+    {
+      "productId": "PROD-20005",
+      "name": "Desk Lamp",
+      "description": "Adjustable desk lamp with LED lighting.",
+      "category": "Furniture",
+      "price": 39.99,
+      "inventoryStatus": "In Stock",
+      "imageURL": "https://via.placeholder.com/150"
+    },
+    {
+      "productId": "PROD-20006",
+      "name": "Wireless Mouse",
+      "description": "Ergonomic wireless mouse for smooth navigation.",
+      "category": "Electronics",
+      "price": 29.99,
+      "inventoryStatus": "In Stock",
+      "imageURL": "https://via.placeholder.com/150"
+    },
+    {
+      "productId": "PROD-20007",
+      "name": "External Hard Drive",
+      "description": "1TB external hard drive for data storage.",
+      "category": "Electronics",
+      "price": 69.99,
+      "inventoryStatus": "In Stock",
+      "imageURL": "https://via.placeholder.com/150"
+    },
+    {
+      "productId": "PROD-20008",
+      "name": "Bluetooth Speaker",
+      "description": "Portable Bluetooth speaker for wireless music streaming.",
+      "category": "Electronics",
+      "price": 49.99,
+      "inventoryStatus": "In Stock",
+      "imageURL": "https://via.placeholder.com/150"
+    },
+    {
+      "productId": "PROD-20009",
+      "name": "Monitor",
+      "description": "27-inch LED monitor with high resolution.",
+      "category": "Electronics",
+      "price": 299.99,
+      "inventoryStatus": "In Stock",
+      "imageURL": "https://via.placeholder.com/150"
+    },
+    {
+      "productId": "PROD-20010",
+      "name": "Keyboard",
+      "description": "Ergonomic keyboard with comfortable typing experience.",
+      "category": "Electronics",
+      "price": 59.99,
+      "inventoryStatus": "In Stock",
+      "imageURL": "https://via.placeholder.com/150"
+    }
+  ]
+}

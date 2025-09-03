@@ -1,23 +1,72 @@
-<?xml version="1.0" encoding="UTF-8"?>
 <mvc:View xmlns:mvc="sap.ui.core.mvc"
-  xmlns="sap.m"
-  xmlns:layout="sap.ui.layout"
-  xmlns:form="sap.ui.layout.form"
-  xmlns:core="sap.ui.core"
-  xmlns:richtexteditor="sap.ui.richtexteditor"
-  xmlns:viz="sap.viz.ui5"
-  controllerName="preview.app.controller.FeedbackView"
-  displayBlock="true">
-  <Page title="FeedbackView" enableScrolling="true">
+          xmlns="sap.m"
+          xmlns:layout="sap.ui.layout"
+          xmlns:form="sap.ui.layout.form"
+          xmlns:core="sap.ui.core"
+          controllerName="converted.feedbackview.controller.FeedbackView"
+          displayBlock="true"
+          xmlns:commons="sap.ui.commons">
+  <Page title="Feedback View" enableScrolling="true">
     <content>
       <Title id="title_64oziztt" text="Feedback Form"/>
-      <form:SimpleForm id="formContainer">
+
+      <form:SimpleForm id="formContainer"
+                       layout="ResponsiveGridLayout"
+                       editable="true"
+                       adjustLabelSpan="false"
+                       labelSpanXL="4"
+                       labelSpanL="3"
+                       labelSpanM="4"
+                       labelSpanS="12"
+                       emptySpanXL="0"
+                       emptySpanL="4"
+                       emptySpanM="0"
+                       emptySpanS="0"
+                       columnsXL="2"
+                       columnsL="1"
+                       columnsM="1"
+                       singleContainerFullSize="false">
         <form:content>
-          <!-- Empty SimpleForm content -->
+          <Label id="labelRating" text="Rating"/>
+          <Select id="ratingSelect"
+                  selectedKey="{feedback>/rating}"
+                  change="onRatingChange"
+                  width="100%">
+            <core:Item key="1" text="1"/>
+            <core:Item key="2" text="2"/>
+            <core:Item key="3" text="3"/>
+            <core:Item key="4" text="4"/>
+            <core:Item key="5" text="5"/>
+          </Select>
+
+          <Label id="labelComments" text="Comments"/>
+          <TextArea id="commentsInput"
+                    value="{feedback>/comments}"
+                    width="100%"
+                    rows="5"/>
+
+          <Label id="labelImage" text="Image (Upload)"/>
+          <Input id="imageInput"
+                 value="{feedback>/imageURL}"
+                 change="onImageUpload"
+                 tooltip="Enter Image URL"/>
+          <Image src="{feedback>/imageURL}"
+                 width="200px"
+                 height="200px"
+                 visible="{= ${feedback>/imageURL} !== '' }"/>
         </form:content>
       </form:SimpleForm>
-      <Button id="buttonSubmit" text="Submit"/>
-      <MessagePopover id="messageArea"/>
+
+      <Button id="submitButton"
+              text="Submit"
+              press="onSubmit"
+              tooltip="Submit Feedback"/>
+
+      <MessagePopover id="messagePopoverBtn"
+                      icon="sap-icon://message-popup"
+                      activeTitle="Messages"
+                      placement="Bottom">
+      </MessagePopover>
     </content>
   </Page>
 </mvc:View>

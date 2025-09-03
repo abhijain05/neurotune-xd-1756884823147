@@ -1,0 +1,229 @@
+{
+  "orders": [
+    {
+      "orderId": "ORD-2023-0001",
+      "customerId": "CUST-10001",
+      "orderDate": "2023-01-20",
+      "status": "Shipped",
+      "totalAmount": 1379.97,
+      "lineItems": [
+        {
+          "productId": "PROD-20001",
+          "quantity": 1,
+          "price": 1299.99
+        },
+        {
+          "productId": "PROD-20006",
+          "quantity": 1,
+          "price": 29.99
+        },
+        {
+          "productId": "PROD-20007",
+          "quantity": 1,
+          "price": 49.99
+        }
+      ],
+      "deliveryInfo": {
+        "shippingAddress": "123 Main St, Anytown, USA",
+        "estimatedDelivery": "2023-01-25"
+      }
+    },
+    {
+      "orderId": "ORD-2023-0002",
+      "customerId": "CUST-10002",
+      "orderDate": "2023-02-25",
+      "status": "Delivered",
+      "totalAmount": 1049.98,
+      "lineItems": [
+        {
+          "productId": "PROD-20002",
+          "quantity": 1,
+          "price": 999.99
+        },
+        {
+          "productId": "PROD-20005",
+          "quantity": 1,
+          "price": 49.99
+        }
+      ],
+      "deliveryInfo": {
+        "shippingAddress": "456 Oak Ave, Anytown, USA",
+        "estimatedDelivery": "2023-03-02"
+      }
+    },
+    {
+      "orderId": "ORD-2023-0003",
+      "customerId": "CUST-10003",
+      "orderDate": "2023-03-30",
+      "status": "Processing",
+      "totalAmount": 329.98,
+      "lineItems": [
+        {
+          "productId": "PROD-20003",
+          "quantity": 1,
+          "price": 249.99
+        },
+        {
+          "productId": "PROD-20008",
+          "quantity": 1,
+          "price": 79.99
+        }
+      ],
+      "deliveryInfo": {
+        "shippingAddress": "789 Pine Ln, Anytown, USA",
+        "estimatedDelivery": "2023-04-05"
+      }
+    },
+    {
+      "orderId": "ORD-2023-0004",
+      "customerId": "CUST-10004",
+      "orderDate": "2023-04-04",
+      "status": "Shipped",
+      "totalAmount": 359.98,
+      "lineItems": [
+        {
+          "productId": "PROD-20004",
+          "quantity": 2,
+          "price": 79.99
+        },
+        {
+          "productId": "PROD-20005",
+          "quantity": 5,
+          "price": 39.99
+        }
+      ],
+      "deliveryInfo": {
+        "shippingAddress": "101 Elm Rd, Anytown, USA",
+        "estimatedDelivery": "2023-04-10"
+      }
+    },
+    {
+      "orderId": "ORD-2023-0005",
+      "customerId": "CUST-10005",
+      "orderDate": "2023-05-09",
+      "status": "Delivered",
+      "totalAmount": 89.98,
+      "lineItems": [
+        {
+          "productId": "PROD-20005",
+          "quantity": 2,
+          "price": 39.99
+        },
+        {
+          "productId": "PROD-20006",
+          "quantity": 1,
+          "price": 9.99
+        }
+      ],
+      "deliveryInfo": {
+        "shippingAddress": "222 Cherry Ct, Anytown, USA",
+        "estimatedDelivery": "2023-05-15"
+      }
+    },
+    {
+      "orderId": "ORD-2023-0006",
+      "customerId": "CUST-10006",
+      "orderDate": "2023-06-14",
+      "status": "Processing",
+      "totalAmount": 729.98,
+      "lineItems": [
+        {
+          "productId": "PROD-20006",
+          "quantity": 1,
+          "price": 29.99
+        },
+        {
+          "productId": "PROD-20009",
+          "quantity": 2,
+          "price": 349.99
+        }
+      ],
+      "deliveryInfo": {
+        "shippingAddress": "333 Willow Way, Anytown, USA",
+        "estimatedDelivery": "2023-06-20"
+      }
+    },
+    {
+      "orderId": "ORD-2023-0007",
+      "customerId": "CUST-10007",
+      "orderDate": "2023-07-19",
+      "status": "Shipped",
+      "totalAmount": 1359.97,
+      "lineItems": [
+        {
+          "productId": "PROD-20007",
+          "quantity": 1,
+          "price": 69.99
+        },
+        {
+          "productId": "PROD-20001",
+          "quantity": 1,
+          "price": 1299.99
+        }
+      ],
+      "deliveryInfo": {
+        "shippingAddress": "444 Maple Dr, Anytown, USA",
+        "estimatedDelivery": "2023-07-25"
+      }
+    },
+    {
+      "orderId": "ORD-2023-0008",
+      "customerId": "CUST-10008",
+      "orderDate": "2023-08-24",
+      "status": "Delivered",
+      "totalAmount": 99.98,
+      "lineItems": [
+        {
+          "productId": "PROD-20008",
+          "quantity": 2,
+          "price": 49.99
+        }
+      ],
+      "deliveryInfo": {
+        "shippingAddress": "555 Birch Pl, Anytown, USA",
+        "estimatedDelivery": "2023-08-30"
+      }
+    },
+    {
+      "orderId": "ORD-2023-0009",
+      "customerId": "CUST-10009",
+      "orderDate": "2023-09-29",
+      "status": "Processing",
+      "totalAmount": 359.97,
+      "lineItems": [
+        {
+          "productId": "PROD-20009",
+          "quantity": 1,
+          "price": 299.99
+        },
+        {
+          "productId": "PROD-20007",
+          "quantity": 1,
+          "price": 59.99
+        }
+      ],
+      "deliveryInfo": {
+        "shippingAddress": "666 Cedar Ave, Anytown, USA",
+        "estimatedDelivery": "2023-10-05"
+      }
+    },
+    {
+      "orderId": "ORD-2023-0010",
+      "customerId": "CUST-10010",
+      "orderDate": "2023-10-04",
+      "status": "Shipped",
+      "totalAmount": 59.98,
+      "lineItems": [
+        {
+          "productId": "PROD-20010",
+          "quantity": 1,
+          "price": 59.99
+        }
+      ],
+      "deliveryInfo": {
+        "shippingAddress": "777 Walnut St, Anytown, USA",
+        "estimatedDelivery": "2023-10-10"
+      }
+    }
+  ]
+}
